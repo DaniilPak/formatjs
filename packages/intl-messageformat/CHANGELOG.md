@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [13.0.1](https://github.com/formatjs/formatjs/compare/intl-messageformat@13.0.0...intl-messageformat@13.0.1) (2026-12-24)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @formatjs/icu-messageformat-parser bumped to 3.5.24
+
 ## [13.0.0](https://github.com/formatjs/formatjs/compare/intl-messageformat@12.2.2...intl-messageformat@13.0.0) (2026-12-19)
 
 

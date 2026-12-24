@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [8.0.8](https://github.com/formatjs/formatjs/compare/@formatjs/intl-displaynames@8.0.7...@formatjs/intl-displaynames@8.0.8) (2026-12-24)
+
+
+### Bug Fixes
+
+* **@formatjs/intl-displaynames:** use short names when narrow ones are missing ([#8585](https://github.com/formatjs/formatjs/issues/8585)) ([5727cb6](https://github.com/formatjs/formatjs/commit/5727cb6a9327970b4a86d3691ecad6f2c2bc98f7))
+
 ## [8.0.7](https://github.com/formatjs/formatjs/compare/@formatjs/intl-displaynames@8.0.6...@formatjs/intl-displaynames@8.0.7) (2026-12-18)
 
 
