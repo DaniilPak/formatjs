@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [9.0.2](https://github.com/formatjs/formatjs/compare/@formatjs/intl-datetimeformat@9.0.1...@formatjs/intl-datetimeformat@9.0.2) (2026-12-24)
+
+
+### Bug Fixes
+
+* **@formatjs/intl-datetimeformat:** keep date padding with timeZoneName ([#8584](https://github.com/formatjs/formatjs/issues/8584)) ([2f92c1b](https://github.com/formatjs/formatjs/commit/2f92c1be1469ebd16a5be215ed892445463bf9a5))
+
 ## [9.0.1](https://github.com/formatjs/formatjs/compare/@formatjs/intl-datetimeformat@9.0.0...@formatjs/intl-datetimeformat@9.0.1) (2026-12-21)
 
 

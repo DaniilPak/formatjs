@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/formatjs/formatjs/compare/formatjs_icu_skeleton_parser_v0.1.3...formatjs_icu_skeleton_parser_v0.1.4) (2026-12-24)
+
+
+### Bug Fixes
+
+* **@formatjs/icu-skeleton-parser:** match ICU currency unit widths ([#8586](https://github.com/formatjs/formatjs/issues/8586)) ([7a37814](https://github.com/formatjs/formatjs/commit/7a378141d12962aa990136c3adcd619f00885a2f))
+
 ## [0.1.3](https://github.com/formatjs/formatjs/compare/formatjs_icu_skeleton_parser_v0.1.2...formatjs_icu_skeleton_parser_v0.1.3) (2026-11-08)
 
 

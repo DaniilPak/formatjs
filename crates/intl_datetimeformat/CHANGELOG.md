@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.7](https://github.com/formatjs/formatjs/compare/formatjs_intl_datetimeformat_v1.2.6...formatjs_intl_datetimeformat_v1.2.7) (2026-12-24)
+
+
+### Bug Fixes
+
+* **@formatjs/intl-datetimeformat:** keep date padding with timeZoneName ([#8584](https://github.com/formatjs/formatjs/issues/8584)) ([2f92c1b](https://github.com/formatjs/formatjs/commit/2f92c1be1469ebd16a5be215ed892445463bf9a5))
+
 ## [1.2.6](https://github.com/formatjs/formatjs/compare/formatjs_intl_datetimeformat_v1.2.5...formatjs_intl_datetimeformat_v1.2.6) (2026-12-21)
 
 

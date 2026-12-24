@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.20.3](https://github.com/formatjs/formatjs/compare/formatjs_cli_v1.20.2...formatjs_cli_v1.20.3) (2026-12-24)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * formatjs_icu_messageformat_parser bumped from 2.0.1 to 2.0.3
+    * formatjs_icu_skeleton_parser bumped from 0.1.3 to 0.1.4
+    * formatjs_linter bumped from 0.8.1 to 0.8.2
+
 ## [1.20.2](https://github.com/formatjs/formatjs/compare/formatjs_cli_v1.20.1...formatjs_cli_v1.20.2) (2026-12-22)
 
 
